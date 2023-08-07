@@ -1,1 +1,1 @@
-本人第一次使用python和github,可能會有不隊的地方,還請見諒
+本人第一次使用python和github,可能會有不對的地方,還請見諒                                                                                                       I use python and github for the first time, there may be something wrong,sorry ;)
